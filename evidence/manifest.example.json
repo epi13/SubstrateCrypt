@@ -1,0 +1,53 @@
+{
+  "schema_version": "0.1",
+  "study_id": "UNASSIGNED",
+  "run_id": "UNASSIGNED",
+  "status": "planned",
+  "claim_status": "hypothesis",
+  "protocol": {
+    "path": "UNASSIGNED",
+    "revision": "UNASSIGNED",
+    "sha256": "UNASSIGNED",
+    "repository_commit": "UNASSIGNED"
+  },
+  "started_utc": null,
+  "finished_utc": null,
+  "operator_role": "UNASSIGNED",
+  "host": {
+    "pseudonym": "UNASSIGNED",
+    "inventory_date_utc": null,
+    "hardware_summary": "UNASSIGNED",
+    "os_kernel": "UNASSIGNED",
+    "virtualization": "unknown",
+    "configuration_changes": []
+  },
+  "source": {
+    "physical_process": "UNASSIGNED",
+    "raw_sample_definition": "UNASSIGNED",
+    "units": "UNASSIGNED",
+    "clock_or_sensor_dependency": "UNASSIGNED",
+    "calibration": "UNASSIGNED"
+  },
+  "conditions": {
+    "condition_id": "UNASSIGNED",
+    "workload": "UNASSIGNED",
+    "randomization_seed": null,
+    "resource_limits": "UNASSIGNED",
+    "abort_reason": null
+  },
+  "adversary_model": {
+    "observations": [],
+    "interventions": [],
+    "excluded_capabilities": []
+  },
+  "analysis": {
+    "revision": "UNASSIGNED",
+    "estimator": "UNASSIGNED",
+    "uncertainty_method": "UNASSIGNED",
+    "claim_scope": "UNASSIGNED"
+  },
+  "artifacts": [],
+  "deviations": [],
+  "result_summary": "not_collected",
+  "notes": "Template only. This file contains no experiment data."
+}
