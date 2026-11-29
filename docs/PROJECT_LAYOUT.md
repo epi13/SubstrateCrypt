@@ -10,7 +10,7 @@ SubstrateCrypt is organized around studies and evidence. Instrumentation and ana
 | experiments/templates/ | Blank preregistration and capture metadata templates |
 | analysis/ | Future analysis tools, versions, and reproducible instructions; no cryptographic library API |
 | evidence/ | Evidence policy, manifests, and reviewed research artifacts |
-| evidence/<study-id>/ | Future study-specific reports and manifests; private or large raw data may remain in controlled external storage |
+| evidence/study-id/ | Future study-specific reports and manifests; private or large raw data may remain in controlled external storage |
 | AGENTS.md | Instructions for coding agents and research assistants |
 | CONTRIBUTING.md | Contribution and review standards |
 | .gitignore | Local-only captures, secrets, and generated artifacts |
