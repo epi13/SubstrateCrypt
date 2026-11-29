@@ -35,7 +35,7 @@ Synthetic controls validate the analysis pipeline only. They are not physical en
 
 ## Entropy-source assessment
 
-First define the raw source and its sampling process. Record startup state, environment, timing, dependence, health failures, and source conditioning. Select applicable methods from NIST SP 800-90B and justify IID or non-IID assumptions. Report the estimator, version, input data, conservative min-entropy estimate, confidence method, sample size, restart behavior, and health tests. Consult the current publication and its published errata.
+First define the raw source and its sampling process. Record startup state, environment, timing, dependence, health failures, and source conditioning. Select applicable methods from NIST SP 800-90B and justify IID or non-IID assumptions. Report the estimator, version, input data, conservative min-entropy estimate, confidence method, sample size, restart behavior, and health tests. Consult the current publication and its published potential-errata notice.
 
 NIST SP 800-90B concerns entropy sources used in random bit generation. Using its methods does not by itself validate a new source, establish an adversary model, prove secrecy after public discussion, or establish key agreement. Deterministic conditioning and hashing cannot create entropy absent from the modeled source. Statistical test suites and failed predictors are not substitutes for source assessment.
 
