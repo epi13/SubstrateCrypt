@@ -1,0 +1,24 @@
+# Local-only measurements and generated exports
+/data/local/
+/evidence/private/
+/evidence/raw/
+/evidence/runs/*/raw/
+/evidence/runs/*/.in-progress/
+
+# Secret material and credentials
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local analysis artifacts
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/

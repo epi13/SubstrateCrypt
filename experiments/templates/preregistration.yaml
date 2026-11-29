@@ -1,0 +1,70 @@
+schema_version: "0.1"
+study:
+  id: "UNASSIGNED"
+  title: "UNASSIGNED"
+  status: "draft"
+  protocol_revision: "UNASSIGNED"
+  created_utc: null
+  primary_contact_role: "UNASSIGNED"
+
+question:
+  primary: "UNASSIGNED"
+  primary_hypothesis: "UNASSIGNED"
+  null_hypothesis: "UNASSIGNED"
+  falsification_conditions: []
+
+source:
+  physical_process: "UNASSIGNED"
+  raw_sample_definition: "UNASSIGNED"
+  sampling_rate_or_trigger: "UNASSIGNED"
+  units: "UNASSIGNED"
+  clock_or_sensor_dependency_graph: "UNASSIGNED"
+  calibration_and_resolution: "UNASSIGNED"
+  conditioning_or_preprocessing: "UNASSIGNED"
+
+adversary:
+  observations: []
+  active_interventions: []
+  training_data_and_code_access: "UNASSIGNED"
+  excluded_capabilities_and_reason: []
+  public_transcript_model: "not_applicable"
+
+design:
+  conditions: []
+  randomization_or_counterbalance: "UNASSIGNED"
+  random_seed: null
+  replication_unit: "UNASSIGNED"
+  planned_replicates: null
+  holdout_grouping: "UNASSIGNED"
+  exclusions_and_reasons: []
+  pilot_separation: "UNASSIGNED"
+
+controls:
+  negative_controls: []
+  synthetic_null: "UNASSIGNED"
+  synthetic_positive_control: "UNASSIGNED"
+  observer_effect_check: "UNASSIGNED"
+
+analysis:
+  primary_outcomes: []
+  entropy_estimator_and_version: "UNASSIGNED"
+  iid_or_non_iid_assumption: "UNASSIGNED"
+  side_information_conditioning: "UNASSIGNED"
+  uncertainty_method: "UNASSIGNED"
+  multiplicity_handling: "UNASSIGNED"
+  analysis_revision_and_environment: "UNASSIGNED"
+
+operations:
+  owner_authorization: "UNASSIGNED"
+  resource_ceilings: "UNASSIGNED"
+  thermal_ceiling: "UNASSIGNED"
+  abort_conditions: []
+  recovery_plan: "UNASSIGNED"
+  private_data_location: "UNASSIGNED"
+
+reporting:
+  claim_status: "hypothesis"
+  decision_rule: "UNASSIGNED"
+  expected_artifacts: []
+  result_template: "UNASSIGNED"
+  deviations_policy: "UNASSIGNED"
